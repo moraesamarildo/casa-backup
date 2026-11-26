@@ -1,0 +1,8 @@
+:root { --bg: #fafaf7; --fg: #1d1d1b; --muted: #6b6b66; }
+@media (prefers-color-scheme: dark) { :root { --bg: #161615; --fg: #f2f2ee; --muted: #a3a39c; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, system-ui, sans-serif; }
+main { max-width: 38rem; margin: 0 auto; padding: 3rem 1rem; }
+h1 { font-size: 1.6rem; margin: 0 0 1rem; }
+p, li { color: var(--fg); }
+small, footer { color: var(--muted); }
+a { color: inherit; }
